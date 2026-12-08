@@ -83,6 +83,10 @@ class CreatorIdentifierTypeMismatch(Linter):
 class LoopNotOnSubworkflowStep(Linter):
     """Only a step that runs a subworkflow may have a ``loop``; Galaxy refuses a loop on any other step."""
 
+
+class StepInputValueFromInvalid(Linter):
+    """A step input ``valueFrom`` must not be empty or blank."""
+
     severity = "error"
     applies_to = ("format2", "native")
     profile = "structural"

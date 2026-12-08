@@ -26,6 +26,7 @@ structural:
     - LoopOutputSourceListInvalid
     - LoopReferenceNotFound
     - OutputMethodWithoutLoop
+    - StepInputValueFromInvalid
 
 best-practices:
   description: "Deviations from recommended authoring practice."
